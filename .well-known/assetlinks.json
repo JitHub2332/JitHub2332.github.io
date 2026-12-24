@@ -1,0 +1,14 @@
+[
+ {
+  "relation": [
+   "delegate_permission/common.handle_all_urls"
+  ],
+  "target": {
+   "namespace": "android_app",
+   "package_name": "com.dancingbones.crunch",
+   "sha256_cert_fingerprints": [
+    "53:D3:20:6F:04:2F:AE:E6:00:75:42:54:53:5C:77:8F:C7:A0:4C:F8:7B:ED:2B:D9:9F:8E:C4:DE:B2:63:AC:59"
+   ]
+  }
+ }
+]
